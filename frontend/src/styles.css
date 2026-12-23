@@ -1,0 +1,7 @@
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:#f3f6f6}
+.barra{background:#123c42;color:#fff}
+.barra a{color:#cfe3e4;text-decoration:none}
+.barra a.active{color:#fff;border-bottom:3px solid #f2b705}
+.btn-primary{--bs-btn-bg:#146c70;--bs-btn-border-color:#146c70;--bs-btn-hover-bg:#0f5457}
+.placa{display:block;background:#fff;border:2px solid #123c42;border-left:12px solid #f2b705;padding:1rem;color:#123c42;text-decoration:none}
+.placa b{display:block;font-size:2rem}
